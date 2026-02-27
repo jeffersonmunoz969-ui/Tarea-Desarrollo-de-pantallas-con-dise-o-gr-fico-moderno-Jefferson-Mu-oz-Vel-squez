@@ -1,0 +1,17 @@
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\Pantallas_interfaz.exe.config
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\Pantallas_interfaz.exe
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\Pantallas_interfaz.pdb
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.csproj.AssemblyReference.cache
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.frmPrincipal.resources
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.Properties.Resources.resources
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.csproj.GenerateResource.cache
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.csproj.CoreCompileInputs.cache
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.exe
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.pdb
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\System.Data.SqlClient.dll
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\System.Data.SqlClient.xml
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.exe.config
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantallas_interfaz.frmLogin.resources
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\obj\Debug\Pantalla.CB5D2DC9.Up2Date
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\MaterialSkin.dll
+C:\Users\jefer\source\repos\Proyecto_1\Pantallas_interfaz\bin\Debug\Microsoft.VisualBasic.PowerPacks.Vs.dll
